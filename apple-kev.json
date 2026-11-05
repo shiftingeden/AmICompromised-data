@@ -1,10 +1,30 @@
 {
- "generated": "2026-10-27T22:14:30Z",
+ "generated": "2026-11-05T14:42:28Z",
  "source": [
   "CISA KEV",
   "NVD"
  ],
  "entries": [
+  {
+   "cve": "CVE-2024-27834",
+   "name": "Apple Multiple Products Improper Authentication Vulnerability",
+   "summary": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.",
+   "dateAdded": "2026-11-04",
+   "ranges": [
+    {
+     "versionEndExcluding": "16.7.8"
+    },
+    {
+     "versionStartIncluding": "17.0",
+     "versionEndExcluding": "17.5"
+    }
+   ],
+   "macRanges": [
+    {
+     "versionEndExcluding": "14.5"
+    }
+   ]
+  },
   {
    "cve": "CVE-2026-86950",
    "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
