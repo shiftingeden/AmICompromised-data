@@ -1,10 +1,38 @@
 {
- "generated": "2026-11-05T14:42:28Z",
+ "generated": "2026-12-17T13:10:03Z",
  "source": [
   "CISA KEV",
   "NVD"
  ],
  "entries": [
+  {
+   "cve": "CVE-2022-32793",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+   "dateAdded": "2026-12-16",
+   "ranges": [
+    {
+     "versionEndExcluding": "15.6"
+    }
+   ],
+   "macRanges": [
+    {
+     "versionStartIncluding": "12.0",
+     "versionEndExcluding": "12.5"
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2022-26771",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+   "dateAdded": "2026-12-16",
+   "ranges": [
+    {
+     "versionEndExcluding": "15.5"
+    }
+   ]
+  },
   {
    "cve": "CVE-2024-27834",
    "name": "Apple Multiple Products Improper Authentication Vulnerability",
